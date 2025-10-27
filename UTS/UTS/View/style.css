@@ -1,0 +1,195 @@
+/* General Styles */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #FF9843;
+}
+
+header .auth-links .login {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #FF9843;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: 2px solid #FF9843;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+header .auth-links .login:hover {
+    background-color: #FF9843;
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+header .logo img {
+    width: 100px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    color: #FF9843;
+    text-decoration: none;
+}
+header nav ul li a:hover {
+    color: #525CEB;
+    text-decoration: none;
+}
+
+.auth-links {
+    display: flex;
+    gap: 15px;
+}
+
+.auth-links a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Banner Section */
+.banner {
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    margin-left: 70px;
+    margin-right: 70px;
+    align-items: center;
+}
+
+.banner-content h1 {
+    color: #FF9843;
+    font-size: 36px;
+}
+
+.banner-content p {
+    margin: 20px 0;
+}
+
+.cta-button {
+    background-color: #FF9843;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+/* Goals Section */
+.goals {
+    background-color: #525CEB;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.goals h2 {
+    margin-bottom: 20px;
+}
+
+.goals ul {
+    list-style: none;
+    padding: 0;
+}
+
+.goals ul li {
+    margin-bottom: 10px;
+}
+
+/* Scholarship Section */
+.scholarships {
+    padding: 50px 20px;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+.scholarships h2 {
+    color: #FF9843;
+    margin-bottom: 20px;
+}
+
+.scholarship-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    /* Menambahkan ini untuk memungkinkan item membungkus */
+}
+
+.scholarship-item {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 20%;
+    min-width: 5px;
+    /* Memastikan item tidak terlalu kecil */
+}
+
+.scholarship-item h3 {
+    color: #FF9843;
+}
+
+.scholarship-item p {
+    margin: 10px 0;
+}
+
+/* Media Queries untuk perangkat seluler */
+@media (max-width: 768px) {
+    .scholarship-list {
+        flex-direction: column;
+        /* Mengubah arah menjadi kolom pada perangkat kecil */
+        align-items: center;
+        /* Memusatkan item */
+    }
+
+    .scholarship-item {
+        width: 90%;
+        /* Mengatur lebar item pada perangkat kecil */
+        margin-bottom: 20px;
+        /* Memberi jarak antara item */
+    }
+
+    .scholarship-item img {
+        width: 100%;
+        /* Menyesuaikan gambar agar responsif */
+        height: auto;
+        /* Mengatur tinggi otomatis agar proporsional */
+    }
+}
+
+@media (max-width: 480px) {
+    .scholarships {
+        padding: 30px 10px;
+        /* Mengurangi padding pada perangkat lebih kecil */
+    }
+
+    .scholarship-item {
+        padding: 15px;
+        /* Mengurangi padding item untuk perangkat kecil */
+    }
+}
+
+footer {
+    background-color: #525CEB;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

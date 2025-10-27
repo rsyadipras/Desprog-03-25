@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Cek Bilangan Prima (Terintegrasi PHP + jQuery)</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h2>Cek Bilangan Prima</h2>
+
+        <form id="formPrima">
+            <label for="angka1">Masukkan Angka Pertama:</label>
+            <input type="number" id="angka1" name="angka1" required>
+
+            <label for="angka2">Masukkan Angka Kedua:</label>
+            <input type="number" id="angka2" name="angka2" required>
+
+            <button type="submit">Hitung & Cek</button>
+        </form>
+
+        <div id="hasil" style="margin-top:20px;"></div>
+    </div>
+
+    <script>
+        $(document).ready(function(){
+            $("#formPrima").on("submit", function(e){
+                e.preventDefault();
+
+                let angka1 = $("#angka1").val();
+                let angka2 = $("#angka2").val();
+
+                if (angka1 === "" || angka2 === "") {
+                    $("#hasil").html("<p style='color:red;'>Mohon isi kedua angka!</p>");
+                    return;
+                }
+
+                // Kirim data ke proses.php tanpa reload
+                $.ajax({
+                    url: "proses.php",
+                    type: "POST",
+                    data: { angka1: angka1, angka2: angka2 },
+                    success: function(response){
+                        $("#hasil").html(response);
+                    },
+                    error: function(){
+                        $("#hasil").html("<p style='color:red;'>Terjadi kesalahan pada server.</p>");
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

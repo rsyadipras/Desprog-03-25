@@ -1,0 +1,62 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #919191;
+  line-height: 1.65;
+  padding-bottom: 100px;
+}
+
+.container-satu {
+  width: 800px;
+  margin: 25px auto;
+  background-color: #ffffff;
+  padding: 5px;
+  box-sizing: border-box;
+  display: flex;
+  border-radius: 25px;
+}
+
+.sidebar-satu {
+  border-radius: 25px 0px 0px 25px;
+  width: 150px;
+  background-image: linear-gradient(90deg, #e3ffe7 0%, #d9e7ff 100%);
+  padding: 10px;
+  box-sizing: border-box;
+  border-right: 1px solid black;
+}
+
+.sidebar-dua {
+  width: 150px;
+  background-image: linear-gradient(90deg, #e3ffe7 0%, #d9e7ff 100%);
+  padding: 10px;
+  box-sizing: border-box;
+  border-radius: 0px 25px 25px 0px;
+  border-left: 1px solid black;
+}
+
+.kolom-utama {
+  flex: 2;
+  padding: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+.logo {
+  width: 100px;
+  margin-left: 20px;
+  margin-right: 10px;
+  float: left;
+}
+
+.footer {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+}

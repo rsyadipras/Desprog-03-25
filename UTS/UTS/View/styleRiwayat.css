@@ -1,0 +1,155 @@
+/* General Styles */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+html, body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #FF9843;
+}
+
+header .auth-links .login {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #FF9843;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: 2px solid #FF9843;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+header .auth-links .login:hover {
+    background-color: #FF9843;
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+header .logo img {
+    width: 100px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    color: #FF9843;
+    text-decoration: none;
+}
+
+header nav ul li a:hover {
+    color: #525CEB;
+    text-decoration: none;
+}
+
+.auth-links {
+    display: flex;
+    gap: 15px;
+}
+
+.auth-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.add-application {
+    text-align: end;
+    margin-bottom: 20px;
+}
+
+.add-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #525CEB;
+    /* Warna hijau */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.add-button:hover {
+    background-color: #3d44a0;
+    /* Warna hijau lebih gelap saat hover */
+}
+
+.history {
+    padding: 20px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.history h2 {
+    margin-bottom: 20px;
+    text-align: start;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.history-table th,
+.history-table td {
+    border: 1px solid #dddddd;
+    text-align: left;
+    padding: 12px;
+}
+
+.history-table th {
+    background-color: #FF9843;
+    color: white;
+}
+
+.status {
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: black;
+}
+
+.action {
+    display: flex;
+}
+
+.detail-link {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.detail-link:hover {
+    text-decoration: underline;
+}
+
+footer {
+    color: #525CEB;
+    text-align: center;
+    padding: 5px;
+    margin-top: 30vh;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    display: block;
+    flex-shrink: 0;
+}
